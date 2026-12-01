@@ -87,7 +87,7 @@ export function weatherIcon(code, isDay = 0, background = 1) {
     </WeatherBase>
   )
 
-  if (code === 45 || code === 48) return (
+  if (code === 45 || code === 48 || code === 49) return (
     <WeatherBase>
       <Layer style={{ transform: 'translateY(-20%) scale(0.8)' }}><Cloud isDay={isDay} background={background} /></Layer>
       <Layer style={{ transform: 'translateX(0%) translateY(20%)' }}><Fog isDay={isDay} background={background} /></Layer>
@@ -175,6 +175,7 @@ export function weatherInfo(code, isDay = 1) {
 
     45: { type: 'fog', label: 'Fog', src: '/icon/weather/fog.svg' },
     48: { type: 'fog', label: 'Rime fog', src: '/icon/weather/fog.svg' },
+    49: { type: 'fog', label: 'Rime fog, sky invisible', src: '/icon/weather/fog.svg' },
 
     51: { type: 'drizzle', intensity: 'light', label: 'Light drizzle', src: '/icon/weather/drizzle.svg' },
     53: { type: 'drizzle', intensity: 'moderate', label: 'Moderate drizzle', src: '/icon/weather/drizzle.svg' },
